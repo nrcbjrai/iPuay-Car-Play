@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IPuayCarPlay" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#A855F7</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">#090D16</item>
+        <item name="android:statusBarColor">#090D16</item>
+        <item name="android:navigationBarColor">#090D16</item>
+    </style>
+</resources>
